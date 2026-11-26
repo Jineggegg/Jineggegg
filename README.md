@@ -57,10 +57,10 @@ Independent developer with a background in actuarial science and artificial inte
 ### Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/activity-dark-sm.svg?v=8dc93f60">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=aa750f90">
-  <source media="(max-width: 600px)" srcset="assets/activity-light-sm.svg?v=1becce07">
-  <img alt="GitHub activity over the past 12 months and languages across public repositories" src="assets/activity-light.svg?v=0032c552" width="100%">
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/activity-dark-sm.svg?v=69c0fe46">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=a972723e">
+  <source media="(max-width: 600px)" srcset="assets/activity-light-sm.svg?v=b5954385">
+  <img alt="GitHub activity over the past 12 months and languages across public repositories" src="assets/activity-light.svg?v=e0cc2d38" width="100%">
 </picture>
 
 <sub>Public data only, from the GitHub API. Refreshed daily by a workflow in this repository.</sub>
