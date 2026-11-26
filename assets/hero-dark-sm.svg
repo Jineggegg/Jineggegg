@@ -1,21 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="332" viewBox="0 0 400 332" role="img" aria-label="Jineggegg. Building dependable tools for AI-assisted software development. AI Engineering: Coding agents, MCP servers and model integrations. Software Development: Typed, tested TypeScript and Python, shipped as real tools. GPU Performance: Getting local models to run well on a single workstation. Data Analytics: Statistical modelling, from an actuarial background.">
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="386" viewBox="0 0 340 386" role="img" aria-label="Jineggegg. Building dependable tools for AI-assisted software development. AI Engineering: Coding agents, MCP servers and model integrations. Software Development: Typed, tested TypeScript and Python, shipped as real tools. GPU Performance: Getting local models to run well on a single workstation. Data Analytics: Statistical modelling, from an actuarial background.">
   <title>Jineggegg. Building dependable tools for AI-assisted software development. AI Engineering: Coding agents, MCP servers and model integrations. Software Development: Typed, tested TypeScript and Python, shipped as real tools. GPU Performance: Getting local models to run well on a single workstation. Data Analytics: Statistical modelling, from an actuarial background.</title>
   <style>text{font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;font-variant-numeric:tabular-nums;}</style>
   <text x="0" y="18" font-size="12.5" fill="#6e7681" font-weight="600" letter-spacing="1.6">JINEGGEGG</text>
-  <text x="0" y="62" font-size="27" fill="#f0f6fc" font-weight="600" letter-spacing="-0.6">Building dependable tools for</text>
-  <text x="0" y="96" font-size="27" fill="#f0f6fc" font-weight="600" letter-spacing="-0.6">AI-assisted software</text>
-  <text x="0" y="130" font-size="27" fill="#f0f6fc" font-weight="600" letter-spacing="-0.6">development.</text>
-  <line x1="0" x2="400" y1="172" y2="172" stroke="#30363d" stroke-width="1"/>
-  <text x="0" y="202" font-size="14" fill="#f0f6fc" font-weight="600">AI Engineering</text>
-  <text x="0" y="225" font-size="13.5" fill="#9198a1">Coding agents, MCP servers</text>
-  <text x="0" y="245" font-size="13.5" fill="#9198a1">and model integrations.</text>
-  <text x="212" y="202" font-size="14" fill="#f0f6fc" font-weight="600">Software Development</text>
-  <text x="212" y="225" font-size="13.5" fill="#9198a1">Typed, tested TypeScript and</text>
-  <text x="212" y="245" font-size="13.5" fill="#9198a1">Python, shipped as real tools.</text>
-  <text x="0" y="281" font-size="14" fill="#f0f6fc" font-weight="600">GPU Performance</text>
-  <text x="0" y="304" font-size="13.5" fill="#9198a1">Getting local models to run</text>
-  <text x="0" y="324" font-size="13.5" fill="#9198a1">well on a single workstation.</text>
-  <text x="212" y="281" font-size="14" fill="#f0f6fc" font-weight="600">Data Analytics</text>
-  <text x="212" y="304" font-size="13.5" fill="#9198a1">Statistical modelling, from an</text>
-  <text x="212" y="324" font-size="13.5" fill="#9198a1">actuarial background.</text>
+  <text x="0" y="62" font-size="25" fill="#f0f6fc" font-weight="600" letter-spacing="-0.6">Building dependable</text>
+  <text x="0" y="96" font-size="25" fill="#f0f6fc" font-weight="600" letter-spacing="-0.6">tools for AI-assisted</text>
+  <text x="0" y="130" font-size="25" fill="#f0f6fc" font-weight="600" letter-spacing="-0.6">software development.</text>
+  <line x1="0" x2="340" y1="172" y2="172" stroke="#30363d" stroke-width="1"/>
+  <text x="0" y="202" font-size="13.5" fill="#f0f6fc" font-weight="600">AI Engineering</text>
+  <text x="0" y="225" font-size="13.5" fill="#9198a1">Coding agents,</text>
+  <text x="0" y="245" font-size="13.5" fill="#9198a1">MCP servers and</text>
+  <text x="0" y="265" font-size="13.5" fill="#9198a1">model integrations.</text>
+  <text x="180" y="202" font-size="13.5" fill="#f0f6fc" font-weight="600">Software Development</text>
+  <text x="180" y="225" font-size="13.5" fill="#9198a1">Typed, tested TypeScript</text>
+  <text x="180" y="245" font-size="13.5" fill="#9198a1">and Python, shipped as</text>
+  <text x="180" y="265" font-size="13.5" fill="#9198a1">real tools.</text>
+  <text x="0" y="301" font-size="13.5" fill="#f0f6fc" font-weight="600">GPU Performance</text>
+  <text x="0" y="324" font-size="13.5" fill="#9198a1">Getting local models</text>
+  <text x="0" y="344" font-size="13.5" fill="#9198a1">to run well on a</text>
+  <text x="0" y="364" font-size="13.5" fill="#9198a1">single workstation.</text>
+  <text x="180" y="301" font-size="13.5" fill="#f0f6fc" font-weight="600">Data Analytics</text>
+  <text x="180" y="324" font-size="13.5" fill="#9198a1">Statistical modelling,</text>
+  <text x="180" y="344" font-size="13.5" fill="#9198a1">from an actuarial</text>
+  <text x="180" y="364" font-size="13.5" fill="#9198a1">background.</text>
 </svg>

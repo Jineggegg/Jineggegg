@@ -1,13 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="209" viewBox="0 0 400 209" role="img" aria-label="Codex Auto Archive. Rule-based archiving for Codex conversations. Manage Codex's native archive in plain language: idle, completion and pull-request rules, a preview before every batch, reversible operations and a local scheduler that never calls a model. (Python, MCP, Pydantic, MIT)">
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="222" viewBox="0 0 340 222" role="img" aria-label="Codex Auto Archive. Rule-based archiving for Codex conversations. Manage Codex's native archive in plain language: idle, completion and pull-request rules, a preview before every batch, reversible operations and a local scheduler that never calls a model. (Python, MCP, Pydantic, MIT)">
   <title>Codex Auto Archive. Rule-based archiving for Codex conversations. Manage Codex's native archive in plain language: idle, completion and pull-request rules, a preview before every batch, reversible operations and a local scheduler that never calls a model. (Python, MCP, Pydantic, MIT)</title>
   <style>text{font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;font-variant-numeric:tabular-nums;}</style>
-  <rect x="0.5" y="0.5" width="399" height="208" rx="12" fill="none" stroke="#d1d9e0"/>
-  <text x="24" y="40" font-size="18" fill="#1f2328" font-weight="600" letter-spacing="-0.2">Codex Auto Archive</text>
-  <path d="M366 37 L376 27 M369 27 H376 V34" fill="none" stroke="#818b98" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="24" y="65" font-size="14.5" fill="#1f2328">Rule-based archiving for Codex conversations.</text>
-  <text x="24" y="91" font-size="14" fill="#59636e">Manage Codex's native archive in plain language: idle,</text>
-  <text x="24" y="112" font-size="14" fill="#59636e">completion and pull-request rules, a preview before every</text>
-  <text x="24" y="133" font-size="14" fill="#59636e">batch, reversible operations and a local scheduler that</text>
-  <text x="24" y="154" font-size="14" fill="#59636e">never calls a model.</text>
-  <text x="24" y="189" font-size="12.5" fill="#818b98" xml:space="preserve">Python  ·  MCP  ·  Pydantic  ·  MIT</text>
+  <rect x="0.5" y="0.5" width="339" height="221" rx="12" fill="none" stroke="#d1d9e0"/>
+  <text x="20" y="36" font-size="18" fill="#1f2328" font-weight="600" letter-spacing="-0.2">Codex Auto Archive</text>
+  <path d="M310 33 L320 23 M313 23 H320 V30" fill="none" stroke="#818b98" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="61" font-size="14.5" fill="#1f2328">Rule-based archiving for Codex conversations.</text>
+  <text x="20" y="87" font-size="14" fill="#59636e">Manage Codex's native archive in plain</text>
+  <text x="20" y="108" font-size="14" fill="#59636e">language: idle, completion and pull-request rules,</text>
+  <text x="20" y="129" font-size="14" fill="#59636e">a preview before every batch, reversible</text>
+  <text x="20" y="150" font-size="14" fill="#59636e">operations and a local scheduler that never calls</text>
+  <text x="20" y="171" font-size="14" fill="#59636e">a model.</text>
+  <text x="20" y="206" font-size="12.5" fill="#818b98" xml:space="preserve">Python  ·  MCP  ·  Pydantic  ·  MIT</text>
 </svg>

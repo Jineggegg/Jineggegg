@@ -33,7 +33,7 @@ ICONS = ASSETS / "icons"
 STATS_FILE = ASSETS / "stats.json"
 README = ROOT / "README.md"
 
-WIDE, NARROW = 840, 400
+WIDE, NARROW = 840, 340
 
 THEMES = {
     "light": {
@@ -99,7 +99,7 @@ PROJECTS = [
         "body": ("A Codex plugin that ends a reply with one suggested next step, "
                  "only when there is a real one, and copies it to the clipboard. "
                  "It adds no model calls and never sends anything on its own."),
-        "meta": ["Python", "Codex hooks", "Windows, macOS, Linux", "MIT"],
+        "meta": ["Python", "Codex hooks", "Cross-platform", "MIT"],
     },
     {
         "slug": "codex-auto-archive",
@@ -143,7 +143,7 @@ def text_width(s: str, size: float, weight: int = 400) -> float:
     return w * size * (1.05 if weight >= 600 else 1.0)
 
 
-def wrap(s: str, size: float, max_w: float, weight: int = 400) -> list[str]:
+def _greedy(s: str, size: float, max_w: float, weight: int) -> list[str]:
     lines, cur = [], ""
     for word in s.split():
         trial = f"{cur} {word}".strip()
@@ -154,6 +154,18 @@ def wrap(s: str, size: float, max_w: float, weight: int = 400) -> list[str]:
             cur = trial
     if cur:
         lines.append(cur)
+    return lines
+
+
+def wrap(s: str, size: float, max_w: float, weight: int = 400) -> list[str]:
+    """Greedy wrap; if the last line is a lone word, narrow the measure to rebalance."""
+    lines = _greedy(s, size, max_w, weight)
+    if len(lines) < 2 or " " in lines[-1]:
+        return lines
+    for k in range(1, 16):
+        trial = _greedy(s, size, max_w * (1 - 0.02 * k), weight)
+        if len(trial) == len(lines) and " " in trial[-1]:
+            return trial
     return lines
 
 
@@ -251,7 +263,7 @@ def hero(theme, narrow):
     s = Svg(W, theme, "Jineggegg. " + HEADLINE + " " +
             " ".join(f"{a}: {b}" for a, b in AREAS))
     s.text(0, 18, "JINEGGEGG", size=12.5, weight=600, fill="subtle", spacing=1.6)
-    hsize = 27 if narrow else 36
+    hsize = 25 if narrow else 36
     lines = wrap(HEADLINE, hsize, W - (0 if narrow else 120), 600)
     y = 18 + (44 if narrow else 54)
     lh = 34 if narrow else 44
@@ -262,7 +274,7 @@ def hero(theme, narrow):
     s.hline(0, W, y)
     y += 30
     cols = 2 if narrow else 4
-    gap = 24
+    gap = 20 if narrow else 24
     cw = (W - gap * (cols - 1)) / cols
     row_h = 0
     top = y
@@ -272,17 +284,17 @@ def hero(theme, narrow):
             top += row_h + 36
             row_h = 0
         x = c * (cw + gap)
-        s.text(x, top, title, size=14, weight=600)
+        s.text(x, top, title, size=13.5 if narrow else 14, weight=600)
         dl = wrap(desc, 13.5, cw - 6)
         for j, line in enumerate(dl):
             s.text(x, top + 23 + j * 20, line, size=13.5, fill="muted")
         row_h = max(row_h, 23 + (len(dl) - 1) * 20)
-    return s.render(top + row_h + 8)
+    return s.render(top + row_h + 22)
 
 
 def stack(theme, narrow):
     W = NARROW if narrow else WIDE
-    pad = 24 if narrow else 28
+    pad = 20 if narrow else 28
     s = Svg(W, theme, "Stack. " + "; ".join(
         f"{g}: " + ", ".join(n for _, n in items) for g, items in STACK))
     isz, fsz, igap, item_gap = 18, 14, 10, 26
@@ -317,7 +329,7 @@ def stack(theme, narrow):
 
 def project(theme, narrow, p):
     W = NARROW if narrow else WIDE
-    pad = 24 if narrow else 28
+    pad = 20 if narrow else 28
     s = Svg(W, theme, f"{p['name']}. {p['tagline']} {p['body']} "
             f"({', '.join(p['meta'])})")
     y = pad + 16
@@ -351,7 +363,7 @@ def project(theme, narrow, p):
 
 def focus(theme, narrow):
     W = NARROW if narrow else WIDE
-    pad = 24 if narrow else 28
+    pad = 20 if narrow else 28
     s = Svg(W, theme, "Current focus. " + " ".join(f"{a}: {b}" for a, b in FOCUS))
     y = pad
     for i, (title, desc) in enumerate(FOCUS):
@@ -383,7 +395,7 @@ def fmt(n: int) -> str:
 
 def activity(theme, narrow, st):
     W = NARROW if narrow else WIDE
-    pad = 24 if narrow else 28
+    pad = 20 if narrow else 28
     t = theme
     metrics = [
         (fmt(st["contributions"]), "Contributions"),
