@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="209" viewBox="0 0 400 209" role="img" aria-label="Cloud Harness. A self-hosted workspace for coding agents. Run Claude Code, Codex and API or local models on your own machine. Every file read, edit and command stays visible, and risky steps wait for your approval from a phone, tablet or desktop. (TypeScript, React, Fastify, Electron, MIT)">
+  <title>Cloud Harness. A self-hosted workspace for coding agents. Run Claude Code, Codex and API or local models on your own machine. Every file read, edit and command stays visible, and risky steps wait for your approval from a phone, tablet or desktop. (TypeScript, React, Fastify, Electron, MIT)</title>
+  <style>text{font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;font-variant-numeric:tabular-nums;}</style>
+  <rect x="0.5" y="0.5" width="399" height="208" rx="12" fill="none" stroke="#30363d"/>
+  <text x="24" y="40" font-size="18" fill="#f0f6fc" font-weight="600" letter-spacing="-0.2">Cloud Harness</text>
+  <path d="M366 37 L376 27 M369 27 H376 V34" fill="none" stroke="#6e7681" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="24" y="65" font-size="14.5" fill="#f0f6fc">A self-hosted workspace for coding agents.</text>
+  <text x="24" y="91" font-size="14" fill="#9198a1">Run Claude Code, Codex and API or local models on your</text>
+  <text x="24" y="112" font-size="14" fill="#9198a1">own machine. Every file read, edit and command stays</text>
+  <text x="24" y="133" font-size="14" fill="#9198a1">visible, and risky steps wait for your approval from a</text>
+  <text x="24" y="154" font-size="14" fill="#9198a1">phone, tablet or desktop.</text>
+  <text x="24" y="189" font-size="12.5" fill="#6e7681" xml:space="preserve">TypeScript  ·  React  ·  Fastify  ·  Electron  ·  MIT</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="175" viewBox="0 0 840 175" role="img" aria-label="Codex Next Prompt. Your next prompt, ready to paste. A Codex plugin that ends a reply with one suggested next step, only when there is a real one, and copies it to the clipboard. It adds no model calls and never sends anything on its own. (Python, Codex hooks, Windows, macOS, Linux, MIT)">
+  <title>Codex Next Prompt. Your next prompt, ready to paste. A Codex plugin that ends a reply with one suggested next step, only when there is a real one, and copies it to the clipboard. It adds no model calls and never sends anything on its own. (Python, Codex hooks, Windows, macOS, Linux, MIT)</title>
+  <style>text{font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;font-variant-numeric:tabular-nums;}</style>
+  <rect x="0.5" y="0.5" width="839" height="174" rx="12" fill="none" stroke="#d1d9e0"/>
+  <text x="28" y="44" font-size="18" fill="#1f2328" font-weight="600" letter-spacing="-0.2">Codex Next Prompt</text>
+  <path d="M802 41 L812 31 M805 31 H812 V38" fill="none" stroke="#818b98" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="28" y="69" font-size="14.5" fill="#1f2328">Your next prompt, ready to paste.</text>
+  <text x="28" y="95" font-size="14" fill="#59636e">A Codex plugin that ends a reply with one suggested next step, only when there is a real one, and copies it</text>
+  <text x="28" y="116" font-size="14" fill="#59636e">to the clipboard. It adds no model calls and never sends anything on its own.</text>
+  <text x="28" y="151" font-size="12.5" fill="#818b98" xml:space="preserve">Python  ·  Codex hooks  ·  Windows, macOS, Linux  ·  MIT</text>
+</svg>

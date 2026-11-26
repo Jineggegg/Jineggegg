@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="253" viewBox="0 0 840 253" role="img" aria-label="Jineggegg. Building dependable tools for AI-assisted software development. AI Engineering: Coding agents, MCP servers and model integrations. Software Development: Typed, tested TypeScript and Python, shipped as real tools. GPU Performance: Getting local models to run well on a single workstation. Data Analytics: Statistical modelling, from an actuarial background.">
+  <title>Jineggegg. Building dependable tools for AI-assisted software development. AI Engineering: Coding agents, MCP servers and model integrations. Software Development: Typed, tested TypeScript and Python, shipped as real tools. GPU Performance: Getting local models to run well on a single workstation. Data Analytics: Statistical modelling, from an actuarial background.</title>
+  <style>text{font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;font-variant-numeric:tabular-nums;}</style>
+  <text x="0" y="18" font-size="12.5" fill="#6e7681" font-weight="600" letter-spacing="1.6">JINEGGEGG</text>
+  <text x="0" y="72" font-size="36" fill="#f0f6fc" font-weight="600" letter-spacing="-0.9">Building dependable tools for AI-assisted</text>
+  <text x="0" y="116" font-size="36" fill="#f0f6fc" font-weight="600" letter-spacing="-0.9">software development.</text>
+  <line x1="0" x2="840" y1="172" y2="172" stroke="#30363d" stroke-width="1"/>
+  <text x="0" y="202" font-size="14" fill="#f0f6fc" font-weight="600">AI Engineering</text>
+  <text x="0" y="225" font-size="13.5" fill="#9198a1">Coding agents, MCP servers</text>
+  <text x="0" y="245" font-size="13.5" fill="#9198a1">and model integrations.</text>
+  <text x="216" y="202" font-size="14" fill="#f0f6fc" font-weight="600">Software Development</text>
+  <text x="216" y="225" font-size="13.5" fill="#9198a1">Typed, tested TypeScript and</text>
+  <text x="216" y="245" font-size="13.5" fill="#9198a1">Python, shipped as real tools.</text>
+  <text x="432" y="202" font-size="14" fill="#f0f6fc" font-weight="600">GPU Performance</text>
+  <text x="432" y="225" font-size="13.5" fill="#9198a1">Getting local models to run</text>
+  <text x="432" y="245" font-size="13.5" fill="#9198a1">well on a single workstation.</text>
+  <text x="648" y="202" font-size="14" fill="#f0f6fc" font-weight="600">Data Analytics</text>
+  <text x="648" y="225" font-size="13.5" fill="#9198a1">Statistical modelling, from an</text>
+  <text x="648" y="245" font-size="13.5" fill="#9198a1">actuarial background.</text>
+</svg>

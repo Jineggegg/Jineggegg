@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="272" viewBox="0 0 840 272" role="img" aria-label="Current focus. AI agents: Long-running coding agents that stay observable and ask before risky steps. Local models: Serving capable open-weight models on hardware you own. GPU performance: Measuring and tuning inference throughput, memory and power. Developer automation: Hooks, schedulers and CI that take routine work off people.">
+  <title>Current focus. AI agents: Long-running coding agents that stay observable and ask before risky steps. Local models: Serving capable open-weight models on hardware you own. GPU performance: Measuring and tuning inference throughput, memory and power. Developer automation: Hooks, schedulers and CI that take routine work off people.</title>
+  <style>text{font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;font-variant-numeric:tabular-nums;}</style>
+  <rect x="0.5" y="0.5" width="839" height="271" rx="12" fill="none" stroke="#d1d9e0"/>
+  <text x="28" y="48" font-size="14.5" fill="#1f2328" font-weight="600">AI agents</text>
+  <text x="248" y="48" font-size="14" fill="#59636e">Long-running coding agents that stay observable and ask before risky steps.</text>
+  <line x1="28" x2="812" y1="76" y2="76" stroke="#d1d9e0" stroke-width="1"/>
+  <text x="28" y="110" font-size="14.5" fill="#1f2328" font-weight="600">Local models</text>
+  <text x="248" y="110" font-size="14" fill="#59636e">Serving capable open-weight models on hardware you own.</text>
+  <line x1="28" x2="812" y1="138" y2="138" stroke="#d1d9e0" stroke-width="1"/>
+  <text x="28" y="172" font-size="14.5" fill="#1f2328" font-weight="600">GPU performance</text>
+  <text x="248" y="172" font-size="14" fill="#59636e">Measuring and tuning inference throughput, memory and power.</text>
+  <line x1="28" x2="812" y1="200" y2="200" stroke="#d1d9e0" stroke-width="1"/>
+  <text x="28" y="234" font-size="14.5" fill="#1f2328" font-weight="600">Developer automation</text>
+  <text x="248" y="234" font-size="14" fill="#59636e">Hooks, schedulers and CI that take routine work off people.</text>
+</svg>

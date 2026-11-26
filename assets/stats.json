@@ -1,0 +1,95 @@
+{
+  "login": "Jineggegg",
+  "range": {
+    "from": "2025-11-23",
+    "to": "2026-11-26"
+  },
+  "contributions": 158,
+  "active_days": 11,
+  "projects": 3,
+  "stars": 1,
+  "languages": [
+    {
+      "name": "TypeScript",
+      "pct": 90.6
+    },
+    {
+      "name": "Python",
+      "pct": 3.8
+    },
+    {
+      "name": "CSS",
+      "pct": 3.3
+    },
+    {
+      "name": "JavaScript",
+      "pct": 1.5
+    },
+    {
+      "name": "Other",
+      "pct": 0.8
+    }
+  ],
+  "months": [
+    {
+      "month": "2025-12",
+      "label": "Dec",
+      "count": 0
+    },
+    {
+      "month": "2026-01",
+      "label": "Jan",
+      "count": 0
+    },
+    {
+      "month": "2026-02",
+      "label": "Feb",
+      "count": 0
+    },
+    {
+      "month": "2026-03",
+      "label": "Mar",
+      "count": 0
+    },
+    {
+      "month": "2026-04",
+      "label": "Apr",
+      "count": 0
+    },
+    {
+      "month": "2026-05",
+      "label": "May",
+      "count": 0
+    },
+    {
+      "month": "2026-06",
+      "label": "Jun",
+      "count": 0
+    },
+    {
+      "month": "2026-07",
+      "label": "Jul",
+      "count": 0
+    },
+    {
+      "month": "2026-08",
+      "label": "Aug",
+      "count": 0
+    },
+    {
+      "month": "2026-09",
+      "label": "Sep",
+      "count": 0
+    },
+    {
+      "month": "2026-10",
+      "label": "Oct",
+      "count": 157
+    },
+    {
+      "month": "2026-11",
+      "label": "Nov",
+      "count": 1
+    }
+  ]
+}

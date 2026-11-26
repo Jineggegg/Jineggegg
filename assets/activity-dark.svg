@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="308" viewBox="0 0 840 308" role="img" aria-label="GitHub activity, past 12 months: 158 contributions, 11 active days, 3 open-source projects, 1 stars. Languages: TypeScript 90.6%, Python 3.8%, CSS 3.3%, JavaScript 1.5%, Other 0.8%.">
+  <title>GitHub activity, past 12 months: 158 contributions, 11 active days, 3 open-source projects, 1 stars. Languages: TypeScript 90.6%, Python 3.8%, CSS 3.3%, JavaScript 1.5%, Other 0.8%.</title>
+  <style>text{font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;font-variant-numeric:tabular-nums;}</style>
+  <rect x="0.5" y="0.5" width="839" height="307" rx="12" fill="none" stroke="#30363d"/>
+  <text x="28" y="58" font-size="32" fill="#f0f6fc" font-weight="600" letter-spacing="-0.8">158</text>
+  <text x="28" y="82" font-size="13" fill="#9198a1">Contributions</text>
+  <text x="224" y="58" font-size="32" fill="#f0f6fc" font-weight="600" letter-spacing="-0.8">11</text>
+  <text x="224" y="82" font-size="13" fill="#9198a1">Active days</text>
+  <text x="420" y="58" font-size="32" fill="#f0f6fc" font-weight="600" letter-spacing="-0.8">3</text>
+  <text x="420" y="82" font-size="13" fill="#9198a1">Open-source projects</text>
+  <text x="616" y="58" font-size="32" fill="#f0f6fc" font-weight="600" letter-spacing="-0.8">1</text>
+  <text x="616" y="82" font-size="13" fill="#9198a1">Stars</text>
+  <line x1="28" x2="812" y1="106" y2="106" stroke="#30363d" stroke-width="1"/>
+  <text x="28" y="132" font-size="11.5" fill="#6e7681" font-weight="600" letter-spacing="1.1">CONTRIBUTIONS BY MONTH</text>
+  <text x="468" y="132" font-size="12" fill="#6e7681" text-anchor="end">Peak 157</text>
+  <rect x="35.7" y="152" width="21.2667" height="84" rx="3" fill="#1a1f26"/>
+  <text x="46.3333" y="256" font-size="11" fill="#6e7681" text-anchor="middle">Dec</text>
+  <rect x="72.3667" y="152" width="21.2667" height="84" rx="3" fill="#1a1f26"/>
+  <text x="83" y="256" font-size="11" fill="#6e7681" text-anchor="middle">Jan</text>
+  <rect x="109.033" y="152" width="21.2667" height="84" rx="3" fill="#1a1f26"/>
+  <text x="119.667" y="256" font-size="11" fill="#6e7681" text-anchor="middle">Feb</text>
+  <rect x="145.7" y="152" width="21.2667" height="84" rx="3" fill="#1a1f26"/>
+  <text x="156.333" y="256" font-size="11" fill="#6e7681" text-anchor="middle">Mar</text>
+  <rect x="182.367" y="152" width="21.2667" height="84" rx="3" fill="#1a1f26"/>
+  <text x="193" y="256" font-size="11" fill="#6e7681" text-anchor="middle">Apr</text>
+  <rect x="219.033" y="152" width="21.2667" height="84" rx="3" fill="#1a1f26"/>
+  <text x="229.667" y="256" font-size="11" fill="#6e7681" text-anchor="middle">May</text>
+  <rect x="255.7" y="152" width="21.2667" height="84" rx="3" fill="#1a1f26"/>
+  <text x="266.333" y="256" font-size="11" fill="#6e7681" text-anchor="middle">Jun</text>
+  <rect x="292.367" y="152" width="21.2667" height="84" rx="3" fill="#1a1f26"/>
+  <text x="303" y="256" font-size="11" fill="#6e7681" text-anchor="middle">Jul</text>
+  <rect x="329.033" y="152" width="21.2667" height="84" rx="3" fill="#1a1f26"/>
+  <text x="339.667" y="256" font-size="11" fill="#6e7681" text-anchor="middle">Aug</text>
+  <rect x="365.7" y="152" width="21.2667" height="84" rx="3" fill="#1a1f26"/>
+  <text x="376.333" y="256" font-size="11" fill="#6e7681" text-anchor="middle">Sep</text>
+  <rect x="402.367" y="152" width="21.2667" height="84" rx="3" fill="#1a1f26"/>
+  <rect x="402.367" y="152" width="21.2667" height="84" rx="3" fill="#8f99d6"/>
+  <text x="413" y="256" font-size="11" fill="#6e7681" text-anchor="middle">Oct</text>
+  <rect x="439.033" y="152" width="21.2667" height="84" rx="3" fill="#1a1f26"/>
+  <rect x="439.033" y="233" width="21.2667" height="3" rx="3" fill="#8f99d6"/>
+  <text x="449.667" y="256" font-size="11" fill="#6e7681" text-anchor="middle">Nov</text>
+  <text x="524" y="132" font-size="11.5" fill="#6e7681" font-weight="600" letter-spacing="1.1">LANGUAGES</text>
+  <clipPath id="lang-w"><rect x="524" y="150" width="288" height="8" rx="4"/></clipPath><g clip-path="url(#lang-w)">
+  <rect x="524" y="150" width="253.68" height="8" rx="0" fill="#8f99d6"/>
+  <rect x="779.68" y="150" width="10.64" height="8" rx="0" fill="#9198a1"/>
+  <rect x="792.32" y="150" width="9.24" height="8" rx="0" fill="#6e7681"/>
+  <rect x="803.56" y="150" width="4.2" height="8" rx="0" fill="#4a525c"/>
+  <rect x="809.76" y="150" width="2.24" height="8" rx="0" fill="#343b44"/>
+  </g>
+  <circle cx="528" cy="179.5" r="4" fill="#8f99d6"/>
+  <text x="540" y="184" font-size="13.5" fill="#f0f6fc">TypeScript</text>
+  <text x="812" y="184" font-size="13.5" fill="#9198a1" text-anchor="end">90.6%</text>
+  <circle cx="528" cy="203.5" r="4" fill="#9198a1"/>
+  <text x="540" y="208" font-size="13.5" fill="#f0f6fc">Python</text>
+  <text x="812" y="208" font-size="13.5" fill="#9198a1" text-anchor="end">3.8%</text>
+  <circle cx="528" cy="227.5" r="4" fill="#6e7681"/>
+  <text x="540" y="232" font-size="13.5" fill="#f0f6fc">CSS</text>
+  <text x="812" y="232" font-size="13.5" fill="#9198a1" text-anchor="end">3.3%</text>
+  <circle cx="528" cy="251.5" r="4" fill="#4a525c"/>
+  <text x="540" y="256" font-size="13.5" fill="#f0f6fc">JavaScript</text>
+  <text x="812" y="256" font-size="13.5" fill="#9198a1" text-anchor="end">1.5%</text>
+  <circle cx="528" cy="275.5" r="4" fill="#343b44"/>
+  <text x="540" y="280" font-size="13.5" fill="#f0f6fc">Other</text>
+  <text x="812" y="280" font-size="13.5" fill="#9198a1" text-anchor="end">0.8%</text>
+</svg>
